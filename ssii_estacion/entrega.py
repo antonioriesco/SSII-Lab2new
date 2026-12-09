@@ -27,7 +27,7 @@ from . import busqueda, entorno as _entorno, modelo, recorrido as _recorrido, so
 
 FUNCIONES_PR1 = ("primero_el_mejor", "anchura", "coste_uniforme", "voraz", "a_estrella")
 FUNCIONES_PR2 = ("q_learning", "politica_de", "iteracion_valores", "politica_desde_valores")
-FUNCIONES_PR3 = ("ascension_colinas", "colinas_con_reinicios", "cruce_ox", "algoritmo_genetico")
+FUNCIONES_PR3 = ("ascension_colinas", "colinas_con_reinicios", "cruce_2pcx", "algoritmo_genetico")
 
 
 class EntregaInvalida(Exception):
